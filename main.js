@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var math_1 = require("./math");
+var utils_1 = require("./utils");
+var sum = (0, math_1.add)(5, 3);
+var difference = (0, math_1.subtract)(10, 4);
+var word = (0, utils_1.capitalize)("typescript");
+(0, utils_1.logMessage)("Sum: ".concat(sum));
+(0, utils_1.logMessage)("Difference: ".concat(difference));
+(0, utils_1.logMessage)("Capitalized Word: ".concat(word));
